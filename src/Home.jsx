@@ -34,6 +34,15 @@ import Contact from './pages/Contact';
 function Home() {
 
   const Navigate = useNavigate();
+
+  const goToCvInd = () => {
+    Navigate('/CvInd')
+  }
+
+  const goToCvEng = () => {
+    Navigate('/CvEng')
+  }
+
   const [Containerscroll, setContainerScroll] = useState(false);
 
     const HandleScroll = () => {
@@ -126,8 +135,8 @@ function Home() {
                   <button type='button' className={`btn ${isDarkMode ? "btn-outline-light" : "btn-outline-dark"}`} data-bs-dismiss='modal' aria-label='Close'>Close</button>
                 </div>
                 <div className='modal-body'>
-                  <a href='' onClick={() => Navigate('/CvInd')} role='button' className={`d-flex justify-content-center align-items-center btn rounded-3 mb-2 w-100 cv-button`}>Resume Indonesia </a>
-                  <a href='' onClick={() => Navigate('/CvEng')} role='button' className={`d-flex justify-content-center align-items-center btn rounded-3 mb-2 w-100 cv-button`}>English Resume </a>
+                  <a href='' onClick={goToCvInd} role='button' className={`d-flex justify-content-center align-items-center btn rounded-3 mb-2 w-100 cv-button`}>Resume Indonesia </a>
+                  <a href='' onClick={goToCvEng} role='button' className={`d-flex justify-content-center align-items-center btn rounded-3 mb-2 w-100 cv-button`}>English Resume </a>
                 </div>
               </div>
             </div>
