@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100% !important;
+  background: white;
+}
+
+#Preview{
+  width: 100dvw !important;
+  height: 100dvh !important;
+  background: rgb(8, 8, 8) !important;
+  display: flex;
+  transition: all 0.25s ease-in-out;
+}
+
+.iframe-preview {
+  width: 100% !important;
+}

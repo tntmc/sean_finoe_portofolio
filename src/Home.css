@@ -1,0 +1,284 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100% !important;
+}
+
+:root {
+  --CTA-text-col: rgb(21, 153, 135);
+}
+
+#Home {
+  height: 90dvh;
+  padding-top: 5%;
+  transition: all 0.4s ease-in-out;
+}
+
+.main-hero {
+  background: transparent !important;
+  border: transparent !important;
+  position: relative;
+  top: 15% !important;
+  padding: 2em;
+}
+
+.hero-container {
+  width: 65% !important;
+  background: transparent !important;
+  border: transparent !important;
+  position: relative;
+  top: 25% !important;
+  padding: 2em;
+}
+
+.hero-container h1 {
+  font-size: 4em;
+}
+
+.rotating-text {
+  font-size: inherit !important;
+  max-width: 50em;
+  font-family: "Montserrat", sans-serif;
+  /* text-align: center !important; */
+  text-align: start !important;
+  animation: border-cursor 0.75s ease-in-out infinite;
+}
+
+@keyframes border-cursor {
+  from {
+    border-right: transparent;
+  }
+
+  to {
+    border-right: 0.05em solid rgb(77, 228, 195);
+  }
+}
+
+.hero-CTA {
+  font-size: 1.25em;
+  color: var(--CTA-text-col);
+  font-weight: 700;
+}
+
+.hero-CTA svg {
+  margin-inline: 0.5em;
+}
+
+#hero-header {
+  width: 75%;
+}
+
+.hero-container .fill {
+  font-weight: 500;
+  font-size: 1.1em;
+  padding: 0.65em;
+}
+
+.hero-container .outline {
+  font-weight: 500;
+  width: 11em;
+  font-size: 1.1em;
+  padding: 0.65em;
+}
+
+
+:is(.fill, .outline) svg{
+  margin-left: 0.5em !important;
+}
+
+.marquee {
+  overflow: hidden;
+  bottom: 10%;
+  height: 8em;
+  width: 60dvw;
+}
+
+.marquee::after, .marquee::before {
+  position: absolute;
+  top: 0;
+  width: 1.75em;
+  height: 100%;
+  z-index: 3 !important;
+  content: "";
+}
+
+.marquee::before {
+  left: 0 !important;
+
+  /* background: black; */
+}
+
+.marquee::after {
+  right: 0 !important;
+
+  /* background: black; */
+}
+
+.animate-marquee .marquee-content {
+  animation: scroll 12s linear infinite;
+}
+
+/* .marquee li {
+  background: rgb(83, 88, 90);
+} */
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-200%);
+  }
+}
+
+.img-marquee {
+  display: flex;
+  justify-content: center;
+  width: 10em;
+  height: auto;
+}
+
+
+.img-marquee img {
+   object-fit: cover;
+   width: 40%;
+   height: 40%;
+}
+
+.cv-button {
+  font-weight: 500 !important;
+  font-size: 1.1em !important;
+  padding: 0.75em;
+}
+
+
+
+@media all and (max-width: 1520px) {
+  .hero-container {
+    width: 75% !important;
+    background: transparent !important;
+    border: transparent !important;
+    position: relative;
+    top: 20% !important;
+  }
+  .hero-container h1 {
+    font-size: 3.5em;
+  }
+  #hero-subheader {
+    font-size: 1.25em;
+  }
+}
+
+@media all and (max-width: 1260px) {
+  .hero-container {
+    width: 80% !important;
+    background: transparent !important;
+    border: transparent !important;
+    position: relative;
+    top: 15% !important;
+  }
+  .hero-container h1 {
+    font-size: 2.75em;
+  }
+  #hero-subheader {
+    font-size: 1em;
+  }
+}
+
+@media all and (max-width: 960px) {
+  .hero-container {
+    width: 100%;
+    background: transparent !important;
+    border: transparent !important;
+    position: relative;
+    top: 15% !important;
+  }
+  .hero-container h1 {
+    font-size: 2.5em;
+  }
+  #hero-subheader {
+    font-size: 0.75em;
+  }
+
+  .hero-container .fill {
+    width: 9em;
+    font-size: 1.1em;
+  }
+
+  .hero-container .outline {
+    width: 9em;
+    font-size: 1.1em;
+  }
+}
+
+@media all and (max-width: 760px) {
+  #Home {
+    height: 100dvh;
+  }
+
+  .hero-container {
+    width: 100% !important;
+    background: transparent !important;
+    border: transparent !important;
+    position: relative;
+    top: 12% !important;
+    margin-inline: 0em;
+    text-align: center !important;
+    padding: 1em;
+  }
+
+  .hero-container h1 {
+    font-size: 2.25em;
+  }
+
+  .hero-CTA {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #hero-header {
+    width: 100%;
+  }
+
+  #hero-subheader {
+    font-size: 0.75em;
+  }
+
+  .marquee {
+    overflow: hidden;
+    bottom: 0%;
+    height: 10em;
+    width: 100dvw;
+  }
+}
+
+@media all and (max-width: 500px) {
+  .hero-container h1 {
+    font-size: 2em;
+  }
+
+  .hero-CTA {
+   font-size: 1em;
+  }
+
+  .hero-container .fill {
+    width: 9em;
+    font-size: 0.75em;
+  }
+
+  .hero-container .outline {
+    width: 9em;
+    font-size: 0.75em;
+  }
+
+
+}

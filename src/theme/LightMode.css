@@ -1,0 +1,263 @@
+
+:root {
+  /* background-color-scheme */
+  --bg-light: rgb(245, 245, 245);
+  --bg-light-secondary: rgb(240, 240, 240);
+
+  /* navbar */
+  --nav-link-light: rgb(36, 36, 36);
+  --nav-link-hover-light: linear-gradient(to right, rgb(100, 184, 170), rgb(105, 240, 195)) !important;
+  --nav-border-light: rgb(230, 230, 230);
+  --nav-bg-light: rgba(216, 216, 216, 0.25);
+  --nav-bg-scroll-light: rgb(235, 235, 235);
+  --nav-shadow: rgba(15, 15, 15, 0.15) 0 0 0.5em;
+  --toggle-background-light: rgb(240, 241, 243);
+
+  /* Home Color */
+  /* rotating text */
+  --rotating-text-light:rgb(44, 170, 149);
+  --bg-light-rotating-text:rgba(15, 173, 147, 0.25);
+
+  /*button outline*/
+  --button-outline-border-light: rgb(77, 184, 150);
+  --button-outline-bg-hover-light: rgb(66, 184, 155);
+  --button-outline-bg-light: rgba(178, 224, 213, 0.3);
+  --button-outline-text-col-light: rgb(64, 173, 146);
+
+  /* button fill */
+  --button-fill-bg-light: rgb(14, 223, 171);
+  --button-fill-bg-hover-light: rgb(80, 196, 171);
+  --button-text-col-light: white;
+
+  /* marquee */
+  --bg-shade-left-light: linear-gradient(to left, rgba(255, 255, 255, 0)50%, rgb(245, 245, 245)100%) !important;
+  --bg-shade-right-light: linear-gradient(to right, rgba(255, 255, 255, 0)0%, rgb(245, 245, 245)100%) !important;
+
+  /* border header */
+  --border-header: rgb(83, 230, 161);
+
+  /* label capsule */
+  --label-capsule-light: rgb(230, 230, 230);
+
+  /*form-control*/
+  --form-control-bg-light: rgb(230, 230, 230);
+  --form-control-bg-focus-light: rgb(240, 240, 240);
+  --form-control-shadow-light: rgba(226, 226, 226, 0.25);
+  --form-control-label-light: rgb(49, 49, 49);
+  --form-control-border-light: rgb(196, 196, 196);
+
+  /* name card */
+  --corner-card-profile-light: rgb(83, 230, 186);
+  --capsule-light: rgb(31, 221, 174);
+  --card-profile-shadow-light: rgba(139, 139, 139, 0.2);
+
+  /*button*/
+  --form-control-button: linear-gradient(to left, rgb(61, 214, 163), rgb(121, 236, 198), rgb(74, 177, 149));
+  --form-control-button-text: rgb(250, 250, 250);
+  --button-save-light: rgb(42, 172, 139);
+
+  /* footer */
+  --footer-card-bg-light: rgb(250, 250, 250);
+}
+
+/* navbar */
+
+.navbar {
+  background: var(--nav-bg-light);
+  border: 1px solid var(--nav-border-light);
+  box-shadow: var(--nav-shadow);
+}
+
+.navbar-scroll {
+  background: var(--nav-bg-scroll-light);
+  box-shadow: var(--nav-shadow);
+}
+
+.nav-link {
+  color: var(--nav-link-light) !important;
+}
+
+.nav-link:hover {
+  font-weight: 600 !important;
+  background: var(--nav-link-hover-light) !important;
+  background-clip: text;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent;
+  color: transparent !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-link.hovered {
+  font-weight: 600 !important;
+  background: var(--nav-link-hover-light) !important;
+  background-clip: text;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent;
+  color: transparent !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-link.active {
+  font-weight: 600 !important;
+  background: var(--nav-link-hover-light) !important;
+  background-clip: text;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent;
+  color: transparent !important;
+  transition: all 0.2s ease-in-out;
+}
+
+#toggle-button svg {
+  color: var(--nav-link-light) !important;
+}
+
+/*mode button*/
+.mode-button {
+  background: var(--toggle-background-light);
+}
+
+
+/* Home */
+#Home {
+  background: var(--bg-light);
+}
+
+.rotating-text {
+  color: var(--rotating-text-light) !important;
+  background: var(--bg-light-rotating-text);
+}
+
+.marquee::before {
+  background: var(--bg-shade-left-light) !important;
+}
+
+.marquee::after {
+  background: var(--bg-shade-right-light) !important;
+}
+
+.cv-button {
+  background: var(--button-fill-bg-light);
+  color: var(--button-text-col-light) !important;
+}
+
+.cv-button:hover {
+  background: var(--button-fill-bg-hover-light);
+}
+
+.hero-container .fill {
+  background: var(--button-fill-bg-light);
+  color: var(--button-text-col-light);
+}
+
+.hero-container .fill:hover {
+  background: var(--button-fill-bg-hover-light);
+}
+
+.hero-container .outline {
+  border: 0.1em solid var(--button-outline-border-light);
+  color: var(--button-outline-text-col-light) !important;
+  background: var(--button-outline-bg-light);
+}
+
+.hero-container .outline:hover {
+  background: var(--button-outline-bg-hover-light);
+  color: var(--button-text-col-light) !important;
+}
+
+/* About */
+#About {
+  background: var(--bg-light-secondary);
+}
+
+.About-Header {
+  border-bottom: 0.15em solid var(--border-header);
+}
+
+/* Project */
+#Project {
+  background: var(--bg-light);
+}
+
+.Project-Header {
+  border-bottom: 0.15em solid var(--border-header);
+}
+
+.label-capsule {
+  background: var(--label-capsule-light);
+}
+
+/* Contact */
+#Contact {
+  background: var(--bg-light-secondary);
+}
+
+.Contact-Header {
+  border-bottom: 0.15em solid var(--border-header);
+}
+
+/* form */
+.form-control {
+  background: var(--form-control-bg-light) !important;
+  color: var(--form-control-label-light);
+}
+
+.form-floating label {
+  color: var(--form-control-label-light);
+}
+
+.form-control:focus {
+  border: 1px solid var(--form-control-border-light);
+  color: var(--form-control-label-light);
+  box-shadow: 0 0 10px var(--form-control-shadow-light), 0 0 20px var(--form-control-shadow-light),
+    0 0 30px var(--form-control-shadow-light);
+  background: var(--form-control-bg-focus-light);
+}
+
+#floatingTextarea:focus {
+  border: 1px solid var(--form-control-border-light);
+  color: var(--form-control-label-light);
+  box-shadow: 0 0 10px var(--form-control-shadow-light), 0 0 20px var(--form-control-shadow-light),
+    0 0 30px var(--form-control-shadow-light);
+  background: var(--form-control-bg-focus-light);
+}
+
+#floatingTextarea label {
+  color: var(--form-control-label-light);
+}
+
+#contact-submit {
+  background-image: var(--form-control-button);
+  color: var(--form-control-button-text) !important;
+}
+
+/* name card */
+.corner-card-profile{
+  background: var(--corner-card-profile-light);
+}
+
+.list-capsule span {
+  background: var(--capsule-light);
+}
+
+.label-card-profile p{
+  background: var(--capsule-light);
+}
+
+.button-saving {
+  background: var(--button-save-light);
+  font-weight: 600;
+}
+
+.button-saving:hover {
+  background: var(--button-save-light);
+  font-weight: 600;
+}
+
+/* Footer */
+.footer-container {
+  background: var(--bg-light-secondary);
+}
+
+.footer-card-banner {
+  background: var(--footer-card-bg-light) !important;
+}

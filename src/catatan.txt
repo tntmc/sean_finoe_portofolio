@@ -1,0 +1,57 @@
+<section className={`${Containerscroll ? 'Home-scroll': ''} ${isDarkMode ? 'dark-mode': ''}`} id='Home'>
+        <div className='bg-fluid' style={{position: 'absolute', top: 0, left: 0, width: '100%', height: 'inherit'}}>
+            <Squares
+              speed={0.5}
+              squareSize={80}
+              direction='diagonal' // up, down, left, right, diagonal
+              borderColor={`${isDarkMode ? '#252525ff' : '#ebebebff'}`}
+              hoverFillColor={`${isDarkMode ? '#494949ff' :'#e6e6e6'}`}
+            />
+        </div>
+
+        <div className='mx-auto hero-container'>
+          <div className='hero-container-body'>
+
+            <h5 className={`mx-auto text-center mb-2 hero-CTA d-flex`}>
+              <MdOutlineHexagon size={20}/> For You, For Everyone
+            </h5>
+
+            <span className='d-flex mx-auto align-items-center justify-content-center mb-2' id='hero-header'>
+              <h1 className={`text-center text-uppercase fw-bold ${isDarkMode ? 'text-light' : 'text-dark'}`}>
+                Lets
+
+                <RotatingText
+                texts={['Search', 'Bought', 'Takeof']}
+                mainClassName={`h1 overflow-hidden rounded-start-3 text-uppercase fw-bold ms-2 me-2 ps-2 pe-2 rotating-text`}
+                staggerFrom={"last"}
+                initial={{ y: "100%" }}
+                animate={{ y: 0 }}
+                exit={{ y: "-120%" }}
+                staggerDuration={0.025}
+                splitLevelClassName="overflow-hidden d-inline-block text-nowrap"
+                transition={{ type: "spring", damping: 30, stiffness: 400 }}
+                rotationInterval={5000}
+              />
+
+                The Digital Product You Want, and get the best offer
+              </h1>
+            </span>
+
+            <h5 className={`text-center mb-4`} id='hero-subheader'>
+              Visit or check all digital product that we have for your needs from this website
+            </h5>
+
+            <span className='d-flex gap-4 ms-3 me-3 mt-3 mb-m-3 align-items-center justify-content-center hero-button-container'>
+              <a href='#About' role='button' className={`d-flex justify-content-center align-items-center btn rounded-3 fill`}>Get started <IoArrowForward size={20}/> </a>
+              <a href='#' role='button' className={`d-flex justify-content-center align-items-center btn rounded-3 outline`}>Visit Store <IoArrowForward size={20}/> </a>
+            </span>
+          </div>
+        </div>
+
+      </section>
+
+      <About isDarkMode={isDarkMode}/>
+      <Product/>
+      <FAQ isDarkMode={isDarkMode}/>
+      <Contact/>
+      <Footer isDarkMode={isDarkMode}/>

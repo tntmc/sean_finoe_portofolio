@@ -1,0 +1,59 @@
+#About {
+  height: auto;
+  padding-top: 5%;
+  transition: all 0.4s ease-in-out;
+}
+
+.about-title-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.About-Header {
+  font-size: 3em !important;
+}
+
+.about-card {
+  background: transparent;
+  border: transparent;
+}
+
+.about-card h5{
+  font-size: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+
+.about-card p{
+  font-size: 1.25em;
+}
+
+
+@media all and (max-width: 1425px) {
+  .about-row {
+    width: 90% !important;
+  }
+}
+
+
+@media all and (max-width: 991px) {
+  #About {
+    height: auto;
+  }
+}
+
+@media all and (max-width: 768px) {
+  .about-card-text {
+    width: 100% !important;
+  }
+
+  .about-card-text h5 {
+    font-size: 1.25em;
+  }
+
+  .about-card-text p {
+    font-size: 1em;
+  }
+}

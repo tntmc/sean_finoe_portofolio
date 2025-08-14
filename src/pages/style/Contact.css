@@ -1,0 +1,119 @@
+
+
+#Contact {
+  height: auto;
+  padding-top: 5%;
+  padding-bottom: 5%;
+  transition: all 0.4s ease-in-out;
+}
+
+.contact-title-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.Contact-Header {
+  font-size: 3em !important;
+}
+
+/* contact form */
+#contact-card {
+  margin-top: 30px;
+  border-radius: 0.5em;
+  margin-bottom: 20px;
+  background: transparent;
+  box-shadow: none;
+  border: transparent;
+  height: 30em;
+}
+
+#contact-card h1{
+  width: 75%;
+}
+
+.form-control {
+  margin-top: 20px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#floatingTextarea {
+  height: 9em;
+  border: none;
+}
+
+#contact-submit {
+  background-size: 300%;
+  font-size: 1em;
+  width: 50%;
+  transition: 0.6s all ease;
+  text-transform: uppercase;
+  font-weight: bold;
+  border-radius: 1em;
+  padding: 1em;
+  border: none !important;
+}
+
+#contact-submit:hover {
+  background-position: right;
+  border: none !important;
+  cursor: pointer;
+}
+
+/* card-name or card-profile */
+.card-profile {
+  border: transparent;
+  box-shadow: 0 0 2em rgba(25, 25, 25, 0.25);
+}
+
+.avatar {
+  width: 3.5em;
+  height: 3.5em;
+  overflow: hidden;
+  border-radius: 50%;
+  position: relative;
+}
+
+.avatar img {
+   object-fit: cover;
+   width: 100%;
+   height: 100%;
+}
+
+.avatar-detail .h5{
+    margin: 0;
+    margin-left: 0.5em;
+}
+
+.list-capsule span {
+  border-radius: 0.5em;
+  padding: 0.5em;
+}
+
+
+.label-card-profile p {
+  font-size: 0.75em !important;
+  padding: 0.65em;
+  border-radius: 2em;
+}
+
+@media all and (max-width: 1425px) {
+  .contact-row {
+    width: 90% !important;
+  }
+}
+
+@media all and (max-width: 1225px) {
+  .contact-row {
+    width: 95% !important;
+  }
+}
+
+@media all and (max-width: 525px) {
+  .contact-list-text {
+    font-size: 0.75em;
+  }
+}

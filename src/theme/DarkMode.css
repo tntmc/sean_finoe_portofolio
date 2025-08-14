@@ -1,0 +1,259 @@
+:root {
+  /* background-color scheme */
+  --bg-dark: rgb(30, 30, 30);
+  --bg-dark-secondary: rgb(20, 20, 20);
+
+  /* navbar */
+  --nav-link-dark: rgb(216, 216, 216);
+  --nav-link-hover-dark: linear-gradient(to right, rgb(44, 134, 127), rgb(63, 250, 203)) !important;
+  --nav-border-dark: rgb(60, 60, 60);
+  --nav-bg-dark: rgba(108, 108, 108, 0.25);
+  --nav-bg-scroll-dark: rgb(50, 50, 50);
+  --nav-shadow: rgba(15, 15, 15, 0.15) 0 0 0.5em;
+  --toggle-background-dark: rgb(51, 52, 53);
+
+  /* rotating-text */
+  --rotating-text-dark:rgb(62, 230, 202);
+  --bg-dark-rotating-text: rgba(73, 136, 125, 0.25);
+
+  /*button outline*/
+  --button-outline-border-dark: rgb(93, 190, 160);
+  --button-outline-bg-hover-dark: rgb(48, 133, 111);
+  --button-outline-bg-dark: rgba(75, 165, 143, 0.25);
+  --button-outline-text-col-dark: rgb(81, 228, 191);
+
+  /* button fill */
+  --button-fill-bg-dark: rgba(23, 146, 99, 0.75);
+  --button-fill-bg-hover-dark: rgb(33, 145, 120);
+  --button-text-col-dark: white;
+
+  /* marquee */
+  --bg-shade-left-dark: linear-gradient(to left, rgba(255, 255, 255, 0)50%, rgb(30, 30, 30)100%) !important;
+  --bg-shade-right-dark: linear-gradient(to right, rgba(255, 255, 255, 0)0%, rgb(30, 30, 30)100%) !important;
+
+  /* border header */
+  --border-header-dark: rgb(74, 202, 174);
+
+  /* label capsule */
+  --label-capsule-dark: rgb(55, 55, 55);
+
+  /*form-control*/
+  --form-control-bg-dark: rgb(45, 45, 45);
+  --form-control-bg-focus-dark: rgb(30, 30, 30);
+  --form-control-shadow-dark: rgba(27, 27, 27, 0.25);
+  --form-control-label-dark: rgb(221, 221, 221);
+  --form-control-border-dark: rgb(72, 72, 72);
+
+  /* name card */
+  --corner-card-profile-dark: rgb(69, 192, 155);
+  --capsule-dark: rgb(14, 163, 138);
+  --card-profile-shadow-dark: rgba(139, 139, 139, 0.2);
+
+  /*button*/
+  --form-control-button-dark: linear-gradient(to left, rgb(57, 189, 156), rgb(102, 196, 184), rgb(57, 134, 127));
+  --form-control-button-text: rgb(250, 250, 250);
+  --button-save-dark: rgb(20, 133, 108);
+
+  /* footer */
+  --footer-card-bg-dark: rgb(50, 50, 50);
+}
+
+/* navbar */
+.dark-mode .navbar {
+  background: var(--nav-bg-dark);
+  border: 1px solid var(--nav-border-dark);
+  box-shadow: var(--nav-shadow);
+}
+
+.dark-mode .navbar-scroll {
+  background: var(--nav-bg-scroll-dark);
+  box-shadow: var(--nav-shadow);
+}
+
+.dark-mode .nav-link {
+  color: var(--nav-link-dark) !important;
+}
+
+.dark-mode .nav-link:hover {
+  background: var(--nav-link-hover-dark) !important;
+  background-clip: text;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent;
+  color: transparent !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.dark-mode .nav-link.hovered {
+  font-weight: 600 !important;
+  background: var(--nav-link-hover-dark) !important;
+  background-clip: text;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent;
+  color: transparent !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.dark-mode .nav-link.active {
+  font-weight: 600 !important;
+  background: var(--nav-link-hover-dark) !important;
+  background-clip: text;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent;
+  color: transparent !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.dark-mode #toggle-button svg {
+  color: var(--nav-link-dark) !important;
+}
+
+/*mode button*/
+.dark-mode .mode-button {
+  background: var(--toggle-background-dark);
+}
+
+
+/* Home */
+.dark-mode #Home {
+  background: var(--bg-dark);
+}
+
+.dark-mode .rotating-text {
+ color: var(--rotating-text-dark) !important;
+ background: var(--bg-dark-rotating-text);
+}
+
+.dark-mode .marquee::before {
+  background: var(--bg-shade-left-dark) !important;
+}
+
+.dark-mode .marquee::after {
+  background: var(--bg-shade-right-dark) !important;
+}
+
+.dark-mode .cv-button {
+  background: var(--button-fill-bg-dark);
+  color: var(--button-text-col-dark);
+}
+
+.dark-mode .cv-button:hover {
+  background: var(--button-fill-bg-hover-dark);
+}
+
+.dark-mode .hero-container .fill {
+  background: var(--button-fill-bg-dark);
+  color: var(--button-text-col-dark);
+}
+
+.dark-mode .hero-container .fill:hover {
+  background: var(--button-fill-bg-hover-dark);
+}
+
+.dark-mode .hero-container .outline {
+  border: 0.1em solid var(--button-outline-border-dark);
+  color: var(--button-outline-text-col-dark) !important;
+  background: var(--button-outline-bg-dark);
+}
+
+.dark-mode .hero-container .outline:hover {
+  background: var(--button-outline-bg-hover-dark);
+  color: var(--button-text-col-dark) !important;
+}
+
+/* About */
+.dark-mode #About {
+  background: var(--bg-dark-secondary);
+}
+
+.dark-mode .About-Header {
+  border-bottom: 0.15em solid var(--border-header-dark);
+}
+
+/* Project */
+.dark-mode #Project {
+  background: var(--bg-dark);
+}
+
+.dark-mode .Project-Header {
+  border-bottom: 0.15em solid var(--border-header-dark);
+}
+
+.dark-mode .label-capsule {
+  background: var(--label-capsule-dark);
+}
+
+/* Contact */
+.dark-mode #Contact {
+  background: var(--bg-dark-secondary);
+}
+
+.dark-mode .Contact-Header {
+  border-bottom: 0.15em solid var(--border-header-dark);
+}
+
+/* form */
+.dark-mode .form-control {
+  background: var(--form-control-bg-dark) !important;
+  color: var(--form-control-label-dark);
+}
+
+.dark-mode .form-floating label {
+  color: var(--form-control-label-dark);
+}
+
+.dark-mode .form-control:focus {
+  border: 1px solid var(--form-control-border-dark);
+  color: var(--form-control-label-dark);
+  box-shadow: 0 0 10px var(--form-control-shadow-dark), 0 0 20px var(--form-control-shadow-dark),
+    0 0 30px var(--form-control-shadow-dark);
+  background: var(--form-control-bg-focus-dark);
+}
+
+.dark-mode #floatingTextarea:focus {
+  border: 1px solid var(--form-control-border-dark);
+  color: var(--form-control-label-dark);
+  box-shadow: 0 0 10px var(--form-control-shadow-dark), 0 0 20px var(--form-control-shadow-dark),
+    0 0 30px var(--form-control-shadow-dark);
+  background: var(--form-control-bg-focus-dark);
+}
+
+.dark-mode #floatingTextarea label {
+  color: var(--form-control-label-dark);
+}
+
+.dark-mode #contact-submit {
+  background-image: var(--form-control-button-dark);
+  color: var(--form-control-button-text) !important;
+}
+
+/* name card */
+.dark-mode .corner-card-profile{
+  background: var(--corner-card-profile-dark);
+}
+
+.dark-mode .list-capsule span {
+  background: var(--capsule-dark);
+}
+
+.dark-mode .label-card-profile p{
+  background: var(--capsule-dark);
+}
+
+.dark-mode .button-saving {
+  background: var(--button-save-dark);
+  font-weight: 600;
+}
+
+.dark-mode .button-saving:hover {
+  background: var(--button-save-dark);
+  font-weight: 600;
+}
+
+/* Footer */
+.dark-mode .footer-container {
+  background: var(--bg-dark-secondary);
+}
+
+.dark-mode .footer-card-banner {
+  background: var(--footer-card-bg-dark) !important;
+}
